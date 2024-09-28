@@ -4,7 +4,13 @@
 * Samuel Acero Garcia
 ## Introducción
 
-Este proyecto ha permitido crear y documentar una red doméstica eficiente para la familia Pérez, usando Cisco Packet Tracer. A través de una arquitectura cliente-servidor y una topología en estrella, se ha logrado una conexión estable y segura entre los dispositivos de la familia y el servidor que hospeda DisneyPlus. Los protocolos y servicios implementados, como TCP/IP, DHCP, y DNS, han sido fundamentales para garantizar la accesibilidad al contenido en línea. Este ejercicio ha sido clave para consolidar los conocimientos teóricos y prácticos en configuración y gestión de redes.
+En este laboratorio se aborda la configuración de una red Small Office Home Office (SOHO) utilizando tecnologías LAN, WLAN, y la interconexión WAN con servicios IPv4. El objetivo principal es afianzar los conceptos fundamentales de redes como VLAN, subneteo, DHCP, DNS, NAT y protocolos de enrutamiento como OSPF y EIGRP.
+
+El laboratorio será desarrollado en Cisco Packet Tracer, emulando una red con dispositivos físicos como switches y routers Cisco. La red incluirá varios servicios de red para su funcionamiento completo, como el acceso a internet, la asignación dinámica de direcciones IP mediante DHCP, y la traducción de direcciones con NAT.
+
+Además, se realizó el cableado estructurado de la red desde el lado físico, conectando todos los equipos también desde el lado físico. Esto tiene como propósito simular una experiencia lo más cercana posible a la realidad, como si estuviéramos en una sala de redes realizando las conexiones en un ambiente de computación. De esta forma, se refuerzan los conceptos de cableado y se adquiere una comprensión más práctica de la infraestructura necesaria para el correcto funcionamiento de la red.
+
+Este laboratorio está diseñado para fortalecer las habilidades prácticas en el diseño, implementación y análisis de una red SOHO, mediante el montaje y configuración de una topología completa. También se busca que los estudiantes sean capaces de diagnosticar y solucionar problemas de conectividad y configurar servicios adicionales requeridos para asegurar un funcionamiento eficiente y seguro de la red. Al finalizar, se documentará el proceso y resultados en un repositorio estilo wiki, para facilitar la revisión y discusión del trabajo realizado.
 
 ## Elementos de la Red 
 ### PC (PC-PT):
