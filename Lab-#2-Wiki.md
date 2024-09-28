@@ -20,44 +20,20 @@ Además, se realizó el cableado estructurado de la red desde el apartado fisico
 * Documentar los resultados y el análisis del laboratorio, así como los desafíos enfrentados y las soluciones implementadas.
 
 ## Elementos de la Red 
-### PC (PC-PT):
+Hardware:
 
- * **Función:** Computador al router inalámbrico para tener conexión a internet y a su vez al servidor.
-
- * **Conexión:** El computador esta conectado por medio de cable ethernet al enrutador inalámbrico para tener acceso a internet.
-
- * **Configuración:** La asignación de las ips al computador se hicieron por DHCP.
-
-### Laptop (Laptop-PT):
-* **Función:** Dispositivo portátil que se conecta al enrutador inalámbrico para acceder a internet y al servidor.
-
-* **Conexión:** La laptop está conectada al enrutador inalámbrico mediante Wi-Fi para acceder a internet.
-
-* **Configuración:** La asignación de las IPs a la laptop se realizó por DHCP.
-
-### Enrutador Inalámbrico (WRT300N):
-
-* **Función:** Administra la red doméstica, proporcionando conexiones tanto cableadas como inalámbricas.
-
-* **Configuración:** DHCP habilitado para distribuir direcciones IP automáticamente y el DNS.
-
-* **Protocolo utilizado:** TCP/IP.
-
-### Módem por Cable (Cable-Modem-PT):
-
-* **Función:** Proporciona el enlace entre la red doméstica y el proveedor de servicios de Internet (ISP).
-
-* **Conexión:** Conectado al enrutador y a la nube de Internet.
-
-### Cloud-PT (Nube de Internet):
-
-* **Función:** Representa la conexión a Internet y facilita la comunicación entre la red doméstica y el servidor web externo a otro lado del mundo, representando así una red estilo WAN.
-
-### Servidor (Server-PT):
-
-* **Función:** Simula un servidor web que aloja DisneyPlus.
-
-* **Configuración:** Se le asigno las ip de forma estatica y se configuro el servicio DNS para hostear la pagina de Disney plus.
+4 PCs: Utilizados para la configuración y verificación de la conectividad de la red.
+2 impresoras: Conectadas a la red para probar la conectividad y funcionalidad de impresión en la red SOHO.
+1 laptop: Utilizada para simular dispositivos móviles que pueden conectarse mediante Wi-Fi o cable.
+1 smartphone: Para simular conexiones inalámbricas a través del Access Point.
+3 servidores:
+Servidor DNS: Gestiona el nombre de dominio de la red.
+Servidor DHCP: Asigna dinámicamente direcciones IP a los dispositivos de la red.
+Servidor Web: Aloja la página web personalizada a la que todos los usuarios deben tener acceso.
+Switch Cisco Serie 2960: Para la configuración de VLANs y conexión de los dispositivos.
+Router Cisco Serie 2811 con módulo WIC-2T: Para la interconexión de redes y configuración de protocolos de enrutamiento.
+Wireless LAN Controller (WLC) 3504 y Lightweight Access Point (LAP) 3702i: Para la implementación y configuración de la red inalámbrica.
+Cableado estructurado: Para conectar físicamente todos los dispositivos en la simulación, emulando un ambiente real de una sala de redes.
 
 ## Tipos de Redes
 
