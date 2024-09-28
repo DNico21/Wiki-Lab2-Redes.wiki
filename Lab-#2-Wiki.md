@@ -10,8 +10,6 @@ El laboratorio será desarrollado en Cisco Packet Tracer, emulando una red con d
 
 Además, se realizó el cableado estructurado de la red desde el apartado fisico, conectando todos los equipos también desde el lado físico. Esto tiene como propósito simular una experiencia lo más cercana posible a la realidad, como si estuviéramos en una sala de redes realizando las conexiones en un ambiente de computación. De esta forma, se refuerzan los conceptos de cableado y se adquiere una comprensión más práctica de la infraestructura necesaria para el correcto funcionamiento de la red.
 
-Este laboratorio está diseñado para fortalecer las habilidades prácticas en el diseño, implementación y análisis de una red SOHO, mediante el montaje y configuración de una topología completa. También se busca que los estudiantes sean capaces de diagnosticar y solucionar problemas de conectividad y configurar servicios adicionales requeridos para asegurar un funcionamiento eficiente y seguro de la red. Al finalizar, se documentará el proceso y resultados en un repositorio estilo wiki, para facilitar la revisión y discusión del trabajo realizado.
-
 ## Elementos de la Red 
 ### PC (PC-PT):
 
