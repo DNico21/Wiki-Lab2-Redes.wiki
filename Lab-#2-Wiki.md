@@ -28,11 +28,6 @@ Además, se realizó el cableado estructurado de la red desde el apartado fisico
 * Servidor DNS: Gestiona el nombre de dominio de la red.
 * Servidor DHCP: Asigna dinámicamente direcciones IP a los dispositivos de la red.
 * Servidor Web: Aloja la página web personalizada a la que todos los usuarios deben tener acceso.
-* Switch Cisco Serie 2960: Para la configuración de VLANs y conexión de los dispositivos.
-* Router Cisco Serie 2811 con módulo WIC-2T: Para la interconexión de redes y configuración de protocolos de enrutamiento.
-* Wireless LAN Controller (WLC) 3504 y Lightweight Access Point (LAP) 3702i: Para la implementación y configuración de la red inalámbrica.
-* Cableado estructurado: Para conectar físicamente todos los dispositivos en la simulación, emulando un ambiente real de una sala de redes.
-
 ## Tipos de Redes
 
 ### Red de Área Local (LAN):
