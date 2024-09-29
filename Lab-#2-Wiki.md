@@ -55,6 +55,23 @@ Se uso de forma dinámica para los end devices y estáticas para los servidores.
 
 ### ¿Qué comando TCP/IP debe utilizar?
 
+### Verifique que se haya asignado correctamente las direcciones IP a cada uno de las interfaces de red de nodos terminales e intermedios. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+
+### Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
+
+### Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs y dispositivos móviles tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada
+
+### Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
+
+
+### Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué
+comando TCP/IP debe utilizar? Capture la verificación realizada.
+
+###  Evalúe y configure el protocolo de enrutamiento en las interfaces de red que se requieran. Anexe la
+evidencias de configuración.
+
+
+
 
 ## Resultados y analisis:
 
