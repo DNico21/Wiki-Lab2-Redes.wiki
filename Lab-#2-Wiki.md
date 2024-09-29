@@ -49,6 +49,10 @@ La metodología seguida para el desarrollo del laboratorio de redes SOHO fue est
 
 ## Respuestas a las preguntas formuladas:
 
+### ¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica
+y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
+Se uso de forma dinámica para los end devices y estáticas para los servidores.
+
 ## Resultados y analisis:
 
 ## Retos presentados:
