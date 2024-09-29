@@ -53,14 +53,16 @@ La metodología seguida para el desarrollo del laboratorio de redes SOHO fue est
 y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
 Se uso de forma dinámica para los end devices y estáticas para los servidores.
 
+### ¿Qué comando TCP/IP debe utilizar?
+
+
 ## Resultados y analisis:
 
 ## Retos presentados:
 
+Uno de los problemas que encontramos durante el laboratorio fue la falta de comunicación entre las VLANs para la asignación de direcciones IP por parte del servidor DHCP. En particular, el servidor DHCP estaba ubicado en la VLAN 55 junto con las impresoras, y estas podían obtener direcciones IP de manera dinámica sin problemas. Sin embargo, al realizar pruebas desde otras VLANs, los dispositivos no podían recibir una dirección IP, ya que las solicitudes DHCP no alcanzaban al servidor. Esta situación evidenció un desafío significativo al intentar extender los servicios DHCP a toda la red con múltiples VLANs.
+
 ## Conclusiones y recomendaciones
-
-
-
 
 ## Referencias
 
