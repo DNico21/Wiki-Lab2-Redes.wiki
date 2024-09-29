@@ -2,114 +2,61 @@
 * Deivid Nicolas Urrea Lara
 * David Esteban Diaz Vargas
 * Samuel Acero Garcia
-## Introducción
+## Síntesis de la metodología:
+La metodología seguida para el desarrollo del laboratorio de redes SOHO fue estructurada en diferentes etapas, abarcando desde la planificación y diseño de la topología de red, hasta la configuración, simulación, y verificación de los servicios de red requeridos. A continuación se describe detalladamente cada etapa:
 
-En este laboratorio se aborda la configuración de una red Small Office Home Office (SOHO) utilizando tecnologías LAN, WLAN, y la interconexión WAN con servicios IPv4. El objetivo principal es afianzar los conceptos fundamentales de redes como VLAN, subneteo, DHCP, DNS, NAT y protocolos de enrutamiento como OSPF y EIGRP.
+### 1.1 Diseño de la Topología de Red:
 
-El laboratorio será desarrollado en Cisco Packet Tracer, emulando una red con dispositivos físicos como switches y routers Cisco. La red incluirá varios servicios de red para su funcionamiento completo, como el acceso a internet, la asignación dinámica de direcciones IP mediante DHCP, y la traducción de direcciones con NAT.
+* **Planificación del Cableado Estructurado:** Para simular una experiencia de instalación física, se planificó cómo se conectarían todos los dispositivos, tomando en cuenta tanto el cableado estructurado como la disposición de cada equipo en la sala de redes. Se buscó representar la disposición física de PCs, servidores, impresoras, y dispositivos móviles, tal como si estuviéramos conectándolos en un entorno de laboratorio real.
 
-Además, se realizó el cableado estructurado de la red desde el apartado fisico, conectando todos los equipos también desde el lado físico. Esto tiene como propósito simular una experiencia lo más cercana posible a la realidad, como si estuviéramos en una sala de redes realizando las conexiones en un ambiente de computación. De esta forma, se refuerzan los conceptos de cableado y se adquiere una comprensión más práctica de la infraestructura necesaria para el correcto funcionamiento de la red.
+* **Definición de las VLANs y Segmentación de Red:** Se diseñaron VLANs específicas para segmentar los diferentes dispositivos de la red: VLANs para impresoras, servidores, usuarios de la oficina, y dispositivos móviles. Esto con el fin de garantizar la segmentación del tráfico y mejorar la seguridad y eficiencia de la red.
 
-## Objetivos específicos:
+* **Esquema de Direccionamiento IPv4:** Se elaboró un esquema de direccionamiento IPv4 basado en los requerimientos del laboratorio, teniendo en cuenta las necesidades de cada VLAN (tamaño, rangos de IPs, etc.). Para este esquema, se utilizaron técnicas de subneteo, asegurando un uso eficiente de las direcciones IP disponibles.
 
-* Afianzar conceptos clave de redes como VLAN, LAN, WLAN e IPv4.
-* Construir y configurar una red SOHO utilizando herramientas de simulación.
-* Realizar el cableado estructurado y conectar todos los equipos desde el lado físico.
-* Configurar servicios de red, incluyendo DHCP, DNS, NAT, y protocolos de enrutamiento.
-* Verificar la conectividad y el funcionamiento adecuado de todos los componentes de la red.
-* Documentar los resultados y el análisis del laboratorio, así como los desafíos enfrentados y las soluciones implementadas.
+### 1.2 Implementación en Cisco Packet Tracer:
 
-## Elementos de la Red 
-* 4 PCs: Utilizados para la configuración y verificación de la conectividad de la red.
-* 2 impresoras: Conectadas a la red para probar la conectividad y funcionalidad de impresión en la red SOHO.
-* 1 laptop: Utilizada para simular dispositivos móviles que pueden conectarse mediante Wi-Fi o cable.
-* 1 smartphone: Para simular conexiones inalámbricas a través del Access Point.
-# 3 servidores:
-* Servidor DNS: Gestiona el nombre de dominio de la red.
-* Servidor DHCP: Asigna dinámicamente direcciones IP a los dispositivos de la red.
-* Servidor Web: Aloja la página web personalizada a la que todos los usuarios deben tener acceso.
-## Tipos de Redes
+* **Montaje Físico y Lógico de la Red:** Se llevó a cabo la implementación de la topología de red tanto desde el lado físico como lógico en Cisco Packet Tracer. Todos los dispositivos, incluyendo PCs, impresoras, laptop, smartphone, servidores, switches, y routers, fueron interconectados para emular una sala de redes con cableado físico.
 
-### Red de Área Local (LAN):
+* **Cableado de los Dispositivos:** Utilizando cableado directo y cruzado según los estándares requeridos, se conectaron los diferentes dispositivos, incluyendo el router Cisco 2811, switches Cisco 2960, Access Points, y el WLC. El montaje incluyó la conexión del WLC con el AP para habilitar la red inalámbrica.
 
-* **Descripción:** El diseño de la red SOHO que hicimos para la casa de la familia Perez es una red LAN que se conecta por medio de internet al servidor creando una red WAN.
+### 1.3 Configuración de los Dispositivos de Red:
 
-* **Protocolo:** TCP/IP, DHCP para la asignación de IP.
+* **Configuración de VLANs y Switches:** Se configuraron las VLANs en los switches Cisco Serie 2960 para segmentar la red según los grupos de dispositivos. Los puertos se asignaron a las VLANs pertinentes, y se utilizaron comandos como switchport mode access y switchport access vlan X para la configuración.
 
-* **LAN y WLAN:** La red LAN en nuestra red es un simple diseño SOHO que tiene un router inalámbrico, un computador conectado por cable ethernet y un portátil conectado inalámbricamente, este es un diseño simple que asemeja muchas redes LAN domesticas en cualquier casa. La red WAN como tal ya incluye el servidor y como este por medio de internet puede llegar a dar los servicios de la pagina de Disney plus a cualquier casa, creando así esta red cliente-servidor.(¿Qué Es una Red de Área Extendida (WAN)? - Explicación Sobre las Redes de Área Extendida - AWS, s. f.)
+* **Configuración del Router y Rutas Estáticas:** El router Cisco Serie 2811 fue configurado para permitir el enrutamiento inter-VLAN, creando subinterfaces para cada VLAN y configurando rutas estáticas donde fue necesario. Adicionalmente, se configuró OSPF como protocolo de enrutamiento para manejar la conectividad WAN de manera eficiente.
 
-* **WAN:** Una red de área amplia (WAN) es la tecnología que conecta entre sí a las oficinas, los centros de datos, las aplicaciones en la nube y el almacenamiento en la nube. Se denomina red de área amplia porque se extiende más allá de un solo edificio o un gran recinto para incluir múltiples ubicaciones repartidas a lo largo de una zona geográfica concreta, o incluso del mundo.  A diferencia de una red LAN (Local Area Network), que se limita a un área geográfica pequeña, como una oficina o un hogar, las redes WAN están diseñadas para conectar múltiples redes LAN y otros tipos de redes, permitiendo la comunicación y el intercambio de datos a larga distancia.
+* **Configuración del WLC y AP:** El Wireless LAN Controller (WLC) fue configurado para manejar la red inalámbrica, mientras que el Lightweight Access Point (AP) se configuró para proporcionar conectividad Wi-Fi. Se aplicaron políticas de seguridad WPA2 para la red inalámbrica.
 
-* **Redes SOHO (Small Office/Home Office):**
-Una red SOHO (Small Office/Home Office) es una red diseñada para entornos de trabajo pequeños, como oficinas pequeñas o para uso en el hogar. Estas redes están orientadas a ofrecer conectividad y servicios básicos a un número limitado de dispositivos y usuarios, combinando simplicidad con funcionalidad. En este caso, esta pequeña red será la casa del señor Pérez y los dispositivos dentro de esta
+* **Servicios de Red:** Se configuraron los servidores DNS, DHCP y Web. El servidor DHCP fue configurado para asignar direcciones IP de manera dinámica a los dispositivos de la red, mientras que el servidor DNS gestionó la resolución de nombres de dominio. El servidor Web se utilizó para alojar una página personalizada a la que debían acceder todos los usuarios de la red.
 
+### 1.4 Pruebas y Verificación del Funcionamiento:
 
-* **Descripción:** La conexión entre el módem y la nube de Internet representa la WAN, que conecta la red doméstica con el ISP y, a su vez, con el servidor web.
+* **Pruebas de Conectividad entre VLANs:** Se llevaron a cabo pruebas para asegurar que los dispositivos dentro de la misma VLAN tuvieran conectividad entre sí. Adicionalmente, se verificó que los dispositivos pudieran comunicarse a través del router para acceder a otras VLANs. Estas pruebas se realizaron mediante comandos ping y verificaciones de las tablas de ARP.
 
-## Topología de Red
+* **Validación de Servicios de Red:** Para los servicios de red configurados, se realizaron diferentes pruebas:
+- **Servidor DHCP:** Se verificó que los dispositivos de la red obtuvieran direcciones IP correctas de manera dinámica según los rangos especificados para cada VLAN.
+- **Servidor DNS y Web:** Se probó el acceso a la página web personalizada mediante el nombre de dominio gestionado por el servidor DNS. Todos los dispositivos, tanto cableados como inalámbricos, pudieron acceder a la página, verificando que la resolución de nombres funcionaba correctamente.
+* **Simulación del Tráfico de Datos:** Utilizando las herramientas de simulación de Cisco Packet Tracer, se analizaron los paquetes que circulaban por la red para confirmar que el tráfico se manejaba adecuadamente. Esto incluyó el uso de filtros de paquetes para observar las solicitudes DNS, las respuestas DHCP, y las conexiones HTTP.
 
-### Topología Estrella:
+### 1.5 Documentación del Proceso:
 
-* **Descripción:** Una red en estrella es una red de computadoras donde las estaciones están conectadas directamente a un punto central y todas las comunicaciones se hacen necesariamente a través de ese punto (conmutador, repetidor o concentrador).
+* **Exportación de Configuraciones:** Se exportaron las configuraciones de los routers y switches utilizando show running-config para mantener un registro de todas las configuraciones realizadas.
 
-**Ventajas:** 
-- La topología estrella es relativamente sencilla de instalar y configurar, ya que cada dispositivo solo necesita un cable que lo conecte al dispositivo central.
-- Dado que todo el tráfico de la red pasa a través del dispositivo central, es más fácil monitorear el rendimiento de la red y gestionar el tráfico. Esto permite identificar rápidamente problemas y optimizar la red según sea necesario.
-- Es fácil añadir nuevos dispositivos a la red sin interrumpir el funcionamiento de los demás nodos. Solo se necesita conectar el nuevo dispositivo al dispositivo central.
-- En redes donde se utiliza un switch como dispositivo central, el rendimiento de la red puede ser muy eficiente, ya que el switch puede manejar el tráfico de manera inteligente, enviando datos solo al nodo de destino.
-
-## Arquitecturas y Servicios
-
-### Arquitectura Cliente-Servidor:
-
-* **Descripción:** La red sigue una arquitectura cliente-servidor, donde los dispositivos cliente (PCs y teléfonos) se conectan al servidor DisneyPlus para acceder al contenido. Se conecta un end-device a un wireless router, se conecta de forma inalámbrica o por cable. Luego, este wireless router se conecta a un cable modem que permite la conexión a la nube o en este caso el internet. Finalmente, esta nube se conecta al servidor que da los servicios de la página.
-
-### Servicio DNS:
-
-* **Descripción:** El servidor DNS traduce el dominio disneyplus.com a una dirección IP, lo que permite que los dispositivos accedan al contenido del sitio web. Esto se hace en el servidor, se colocó el nombre www.disneyplus.com con una dirección 209.165.200.225 apuntando hacia la Ip del servidor.
-
-### Servicio DHCP:
-
-* **Descripción:** El enrutador inalámbrico distribuye direcciones IP a los dispositivos de manera automática. En este caso, el servicio DHCP se realizó en el Wireless Router, gracias a esto, las computadoras reciben una IPv4 address autómatica, junto a una Subnet Mask y un DNS server.
-
-## Protocolos y Modelos
-
-### Protocolo TCP/IP:
-
-* **Descripción:** El protocolo TCP/IP se utiliza para garantizar la transmisión fiable de datos entre los dispositivos de la red y el servidor DisneyPlus.
-
-### Modelo OSI:
-
-* **Descripción:** El modelo OSI ayuda a estructurar y entender el proceso de comunicación de datos en la red. Se destacan las capas de red, transporte y aplicación en esta configuración.
-
-## Pruebas y Validación
-
-* **Pruebas Realizadas:** Para rectificar que nuestros equipos de la red de la casa Pérez pueda conectarse con el servidor web de disney plus usamos la función "Desktop" y "web browsing" de cisco para ingresar al url de la pagina. Las pruebas realizadas fueron ping 209.165.200.225 (ping hasta el servidor) y ping 192.168.1.1 (ping hasta el wireless router). Finalmente, ingresamos al web browser lo que nos llevó a la página que se tiene en el servidor dando una conexón exitosa entre el cliente y el servidor.
+* **Capturas de Pantalla y Análisis de Resultados:** Se tomaron capturas de pantalla durante las pruebas y configuraciones clave, las cuales fueron documentadas y analizadas en la sección de Resultados. Estas capturas ayudaron a ilustrar la verificación del funcionamiento de cada parte de la red y a documentar los problemas que surgieron y las soluciones aplicadas.
 
 
-* **Resultados de las Pruebas:** Después de hacer las pruebas en ambos equipos obtuvimos resultados exitosos, se pudo lograr la conexión con la pagina de Disney plus tanto en el pc como en la laptop.
+## Resultados de configuración y verificación de funcionamiento:
+
+## Respuestas a las preguntas formuladas:
+
+## Resultados y analisis:
+
+## Retos presentados:
+
+## Conclusiones y recomendaciones
 
 
 
-## Desafíos Encontrados
-
-Los principales problemas que tuvimos fue mas que todo la configuración de ips estáticas en el servidor y cómo estas afectaban las de los equipos. Además de problemas de conexión con el servidor con problemas como "Host Name Unresolved"
-
-## Colaboración y Trabajo en Equipo
-
-* **Roles y Responsabilidades:** Descripción de los roles de cada miembro del equipo.
-
-* **Actas de Reuniones:** Resumen de las reuniones del equipo, incluyendo decisiones clave.
-
-## Conclusiones
-
-El desarrollo de esta red doméstica para la familia Pérez, utilizando Cisco Packet Tracer, nos permitió aplicar de manera práctica los conceptos de redes que hemos aprendido en clase. Desde la configuración de los dispositivos y la implementación de una arquitectura cliente-servidor, hasta la configuración de servicios críticos como DHCP y DNS, cada paso del proyecto fue esencial para garantizar la conectividad y el correcto acceso al servicio de DisneyPlus.
-
-Uno de los aspectos más destacados fue la capacidad de integrar múltiples elementos de red de manera cohesiva, asegurando una comunicación fluida entre los dispositivos finales y el servidor. A través de pruebas exhaustivas y validación de la red, logramos confirmar que la solución implementada no solo cumplía con los requisitos del desafío, sino que también era estable y eficiente.
-
-Los desafíos encontrados, especialmente relacionados con la configuración de IPs estáticas y la resolución de nombres de host, nos brindaron una valiosa oportunidad para profundizar en la resolución de problemas de red y afinar nuestras habilidades técnicas.
-
-En conclusión, este proyecto no solo cumplió con los objetivos establecidos, sino que también reforzó nuestra comprensión de las redes de área local (LAN) y de área amplia (WAN), así como la importancia de una planificación y configuración adecuada para garantizar un rendimiento óptimo de la red. La experiencia adquirida será invaluable para futuros proyectos en el campo de las redes informáticas.
 
 ## Referencias
 
