@@ -31,6 +31,15 @@ La metodología seguida para el desarrollo del laboratorio de redes SOHO fue est
 
 ![image](https://github.com/user-attachments/assets/1094fbb9-f613-4e86-8625-dab21faa096c)
 
+Para saber las características de cada dispositivo, usamos el comand ipconfig /all como podemos ver en la siguiente imagen:
+
+![image](https://github.com/user-attachments/assets/c9d4a3f4-6386-49f0-9c22-ec3a4dbd6522)
+
+En las siguiente tabla se resume la información de cada dispositivo:
+
+![image](https://github.com/user-attachments/assets/f9373230-61b7-4cf3-8536-c503cc1b6bbb)
+
+
 * **Configuración del Router y Rutas Estáticas:** El router Cisco Serie 2811 fue configurado para permitir el enrutamiento inter-VLAN, creando subinterfaces para cada VLAN y configurando rutas estáticas donde fue necesario. Adicionalmente, se configuró OSPF como protocolo de enrutamiento para manejar la conectividad WAN de manera eficiente.
 
 * **Configuración del WLC y AP:** El Wireless LAN Controller (WLC) fue configurado para manejar la red inalámbrica, mientras que el Lightweight Access Point (AP) se configuró para proporcionar conectividad Wi-Fi. Se aplicaron políticas de seguridad WPA2 para la red inalámbrica.
@@ -57,13 +66,53 @@ La metodología seguida para el desarrollo del laboratorio de redes SOHO fue est
 
 ## Respuestas a las preguntas formuladas:
 
-### ¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica
-y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
-Se uso de forma dinámica para los end devices y estáticas para los servidores.
+### ¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
 
-### ¿Qué comando TCP/IP debe utilizar?
+ La mayoría de los dispositivos de usuario final (PCs, impresoras) deben obtener sus direcciones IP dinámicamente desde el Servidor DHCP. Esto es más fácil de gestionar, ya que no se requiere configurar manualmente cada dispositivo. Todos los dispositivos conectados a las VLAN 20, 40 y 55 deben obtener sus direcciones IP de manera dinámica mediante el servidor DHCP. Método: DHCP en el servidor (ya configurado en la VLAN 55).
+
+Algunos dispositivos críticos, como los routers, switches, el propio servidor DHCP y el gateway, necesitan tener una IP estática para asegurar la correcta configuración y gestión de la red.
+
+Se usa NAT para traducir las direcciones privadas de la red interna a una dirección pública que pueda salir a Internet. 
+
+Usamos NAT Dinámico:
+
+Objetivo: Usar un pool de direcciones públicas que se asignan dinámicamente cuando los dispositivos internos necesitan acceder a Internet.
+¿Dónde?: Se configura en el Router SOHO. Si tienes un rango limitado de direcciones IP públicas, puedes hacer que el router las asigne de manera dinámica a las conexiones internas.
 
 ### Verifique que se haya asignado correctamente las direcciones IP a cada uno de las interfaces de red de nodos terminales e intermedios. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+
+Para esta pregunta, usamos el comando ipconfig /all ya usado previamente
+
+Tablet:
+![image](https://github.com/user-attachments/assets/929efcc3-7c9c-4121-8a34-3fd8abb939c4)
+Laptop:
+![image](https://github.com/user-attachments/assets/0c6518ba-d807-4035-8943-72813860b6d3)
+Smartphone:
+![image](https://github.com/user-attachments/assets/dcb53824-710e-42f2-9c2b-b453af1790f9)
+Printer 3
+![image](https://github.com/user-attachments/assets/9b51d88c-e065-4d57-8916-ed8f79c941a0)
+PC 1
+![image](https://github.com/user-attachments/assets/0d26b62c-d48d-477e-ad5c-d44838417760)
+PC 2
+![image](https://github.com/user-attachments/assets/55c0fe1b-25b4-4b95-92dd-c31b8b04c781)
+PC 3
+![image](https://github.com/user-attachments/assets/76be35c5-cd16-464f-a9e9-211edcabfcbe)
+PC 4
+![image](https://github.com/user-attachments/assets/e47aa31e-e5ea-42ce-9901-4e326f995ae3)
+Printer 2
+![image](https://github.com/user-attachments/assets/6281f1be-a66a-4b01-8cbd-30ff1266fe1a)
+SW1:
+![image](https://github.com/user-attachments/assets/5653345c-782a-4917-bfd0-ca52f2536936)
+![image](https://github.com/user-attachments/assets/eaeeafaa-698f-437b-bd94-c6c7d364c226)
+![image](https://github.com/user-attachments/assets/9cce27db-2886-400a-995d-dacf29f623fd)
+
+
+
+
+
+
+
+
 
 ### Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
 
