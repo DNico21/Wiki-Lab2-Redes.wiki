@@ -34,8 +34,8 @@ La metodología seguida para el desarrollo del laboratorio de redes SOHO fue est
 * **Pruebas de Conectividad entre VLANs:** Se llevaron a cabo pruebas para asegurar que los dispositivos dentro de la misma VLAN tuvieran conectividad entre sí. Adicionalmente, se verificó que los dispositivos pudieran comunicarse a través del router para acceder a otras VLANs. Estas pruebas se realizaron mediante comandos ping y verificaciones de las tablas de ARP.
 
 * **Validación de Servicios de Red:** Para los servicios de red configurados, se realizaron diferentes pruebas:
-- **Servidor DHCP:** Se verificó que los dispositivos de la red obtuvieran direcciones IP correctas de manera dinámica según los rangos especificados para cada VLAN.
-- **Servidor DNS y Web:** Se probó el acceso a la página web personalizada mediante el nombre de dominio gestionado por el servidor DNS. Todos los dispositivos, tanto cableados como inalámbricos, pudieron acceder a la página, verificando que la resolución de nombres funcionaba correctamente.
+  - **Servidor DHCP:** Se verificó que los dispositivos de la red obtuvieran direcciones IP correctas de manera dinámica según los rangos especificados para cada VLAN.
+  - **Servidor DNS y Web:** Se probó el acceso a la página web personalizada mediante el nombre de dominio gestionado por el servidor DNS. Todos los dispositivos, tanto cableados como inalámbricos, pudieron acceder a la página, verificando que la resolución de nombres funcionaba correctamente.
 * **Simulación del Tráfico de Datos:** Utilizando las herramientas de simulación de Cisco Packet Tracer, se analizaron los paquetes que circulaban por la red para confirmar que el tráfico se manejaba adecuadamente. Esto incluyó el uso de filtros de paquetes para observar las solicitudes DNS, las respuestas DHCP, y las conexiones HTTP.
 
 ### 1.5 Documentación del Proceso:
