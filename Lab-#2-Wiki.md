@@ -23,6 +23,14 @@ La metodología seguida para el desarrollo del laboratorio de redes SOHO fue est
 
 * **Configuración de VLANs y Switches:** Se configuraron las VLANs en los switches Cisco Serie 2960 para segmentar la red según los grupos de dispositivos. Los puertos se asignaron a las VLANs pertinentes, y se utilizaron comandos como switchport mode access y switchport access vlan X para la configuración.
 
+## ¿Cuántas sub net necesito? EN este caso, fueron necesarias 4 sub redes en la red SOHO: 
+     - Vlan 20 (Guest) : PC 1-3 , Smartphone (3 dispositivos)
+     - Vlan 40 (Internal) : PC 2-4 , Tablet (3 dispositivos)
+     - Vlan 55 (Staff) : Server DHCP , Printers , Laptop (4 dispositivos)
+     - Vlan 99 (Native)
+
+![image](https://github.com/user-attachments/assets/1094fbb9-f613-4e86-8625-dab21faa096c)
+
 * **Configuración del Router y Rutas Estáticas:** El router Cisco Serie 2811 fue configurado para permitir el enrutamiento inter-VLAN, creando subinterfaces para cada VLAN y configurando rutas estáticas donde fue necesario. Adicionalmente, se configuró OSPF como protocolo de enrutamiento para manejar la conectividad WAN de manera eficiente.
 
 * **Configuración del WLC y AP:** El Wireless LAN Controller (WLC) fue configurado para manejar la red inalámbrica, mientras que el Lightweight Access Point (AP) se configuró para proporcionar conectividad Wi-Fi. Se aplicaron políticas de seguridad WPA2 para la red inalámbrica.
