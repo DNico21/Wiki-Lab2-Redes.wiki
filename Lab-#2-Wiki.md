@@ -337,6 +337,7 @@ Se envian archivos txt adjuntados1.
 
 ### Configuración General de los Routers
 
+###  Análisis y descripción del proceso de configuración de los servicios de red necesarios para el funcionamiento efectivo de la red empresarial.
 1. **Asignación de direcciones IP a las interfaces**:  
    Se asignaron direcciones IP a las interfaces físicas y subinterfaces de los routers, dependiendo de su función en la topología. Las subinterfaces se configuraron para el manejo de VLANs utilizando **encapsulación dot1Q**.
 
@@ -401,6 +402,8 @@ Las interfaces seriales se utilizaron para las conexiones WAN entre los routers.
    Router#(config-line) password [contraseña]
    Router#(config-line) login
    ```
+
+### Flujo de datos al acceder a la página del servidor web desde los dispositivos en las diferentes VLANs utilizando DNS. También verifica la conectividad entre PCs y con el Gateway, justificando tu análisis con capturas del simulador y filtros de paquetes de Cisco Packet Tracer.
 **Conectividad entre nodos terminales y servidor WEB:**
 
 ![image](https://github.com/user-attachments/assets/f197a51f-e993-4f68-9061-fa5abcc647e5)
@@ -436,14 +439,6 @@ En las siguiente tabla se resume la información de cada dispositivo:
 * **Configuración del WLC y AP:** El Wireless LAN Controller (WLC) fue configurado para manejar la red inalámbrica, mientras que el Lightweight Access Point (AP) se configuró para proporcionar conectividad Wi-Fi. Se aplicaron políticas de seguridad WPA2 para la red inalámbrica.
 
 * **Servicios de Red:** Se configuraron los servidores DNS, DHCP y Web. El servidor DHCP fue configurado para asignar direcciones IP de manera dinámica a los dispositivos de la red, mientras que el servidor DNS gestionó la resolución de nombres de dominio. El servidor Web se utilizó para alojar una página personalizada a la que debían acceder todos los usuarios de la red.
-
-###  Análisis y descripción del proceso de configuración de los servicios de red necesarios para el funcionamiento efectivo de la red empresarial.
-
-
-
-### Flujo de datos al acceder a la página del servidor web desde los dispositivos en las diferentes VLANs utilizando DNS. También verifica la conectividad entre PCs y con el Gateway, justificando tu análisis con capturas del simulador y filtros de paquetes de Cisco Packet Tracer.
-
-
 
 ## Retos presentados:
 
