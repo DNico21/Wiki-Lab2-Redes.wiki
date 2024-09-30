@@ -171,6 +171,7 @@ Smartphone
 
 
 ###  Evalúe y configure el protocolo de enrutamiento en las interfaces de red que se requieran. Anexe las evidencias de configuración.
+Evidencias de la configuración adjuntadas en los archivos .txt.
 
 
 
