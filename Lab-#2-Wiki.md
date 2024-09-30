@@ -1,8 +1,11 @@
 ## Integrantes grupo 2
+
 * Deivid Nicolas Urrea Lara
 * David Esteban Diaz Vargas
 * Samuel Acero Garcia
+
 ## Síntesis de la metodología:
+
 La metodología seguida para el desarrollo del laboratorio de redes SOHO fue estructurada en diferentes etapas, abarcando desde la planificación y diseño de la topología de red, hasta la configuración, simulación, y verificación de los servicios de red requeridos. A continuación se describe detalladamente cada etapa:
 
 ### 1.1 Diseño de la Topología de Red:
@@ -28,8 +31,11 @@ La metodología seguida para el desarrollo del laboratorio de redes SOHO fue est
 * **Pruebas de Conectividad entre VLANs:** Se llevaron a cabo pruebas para asegurar que los dispositivos dentro de la misma VLAN tuvieran conectividad entre sí. Adicionalmente, se verificó que los dispositivos pudieran comunicarse a través del router para acceder a otras VLANs. Estas pruebas se realizaron mediante comandos ping y verificaciones de las tablas de ARP.
 
 * **Validación de Servicios de Red:** Para los servicios de red configurados, se realizaron diferentes pruebas:
+
   - **Servidor DHCP:** Se verificó que los dispositivos de la red obtuvieran direcciones IP correctas de manera dinámica según los rangos especificados para cada VLAN.
+
   - **Servidor DNS y Web:** Se probó el acceso a la página web personalizada mediante el nombre de dominio gestionado por el servidor DNS. Todos los dispositivos, tanto cableados como inalámbricos, pudieron acceder a la página, verificando que la resolución de nombres funcionaba correctamente.
+
 * **Simulación del Tráfico de Datos:** Utilizando las herramientas de simulación de Cisco Packet Tracer, se analizaron los paquetes que circulaban por la red para confirmar que el tráfico se manejaba adecuadamente. Esto incluyó el uso de filtros de paquetes para observar las solicitudes DNS, las respuestas DHCP, y las conexiones HTTP.
 
 ### 1.5 Documentación del Proceso:
@@ -41,6 +47,79 @@ La metodología seguida para el desarrollo del laboratorio de redes SOHO fue est
 
 ## Resultados de configuración y verificación de funcionamiento:
 
+Verificación Vlans:
+
+# Switch 1:
+
+![image](https://github.com/user-attachments/assets/df0d0e6c-7995-444f-ba5b-299a2bf058e7)
+
+
+# Switch 2:
+
+![image](https://github.com/user-attachments/assets/43da4d02-de15-4b5b-a995-559e5f36ea5a)
+
+# Switch 3:
+
+![image](https://github.com/user-attachments/assets/06c35625-33fd-49e1-ad6e-4ca428455ce9)
+
+
+Verificación trunks:
+
+# Switch 1:
+
+![image](https://github.com/user-attachments/assets/de6df6d4-81cf-4b10-b35a-ebafc8336772)
+
+
+# Switch 2:
+
+![image](https://github.com/user-attachments/assets/7edfc267-701c-4239-9411-950abfbd1601)
+
+# Switch 3: 
+
+![image](https://github.com/user-attachments/assets/b93b7d2f-20d9-4886-add0-900e8e87ccd3)
+
+# DHCP:
+
+Configuración DHCP:
+
+![image](https://github.com/user-attachments/assets/b2f5d7b1-89ae-44e2-bc25-2c8f80e559c8)
+
+## Vlan 20
+
+![image](https://github.com/user-attachments/assets/e3a08ea6-aefb-4f08-b289-7fef989aeba4)
+
+# Dispositivo de la Vlan 20 con IP por DHCP
+
+![image](https://github.com/user-attachments/assets/e53873f2-e451-4e7d-a69e-3f6caa1f894d)
+
+
+## Vlan 40
+
+![image](https://github.com/user-attachments/assets/22716960-0864-41cb-8547-ec762d32a626)
+
+# Dispositivo de la Vlan 40 con IP por DHCP
+
+![image](https://github.com/user-attachments/assets/66441b35-7e86-4c73-83ab-130f7f67724a)
+
+## Vlan 55
+
+![image](https://github.com/user-attachments/assets/b623dc1b-3015-4f8a-bcf8-c75d756385b8)
+
+# Dispositivo de la Vlan 55 con IP por DHCP
+
+![image](https://github.com/user-attachments/assets/267210ea-1954-428f-8eab-ad6aa60469a2)
+
+## Vlan 99
+
+![image](https://github.com/user-attachments/assets/295b416e-9e6c-4a1e-b447-871101f7afa5)
+
+# Routers Internet
+
+![image](https://github.com/user-attachments/assets/11bea3b7-e6f3-44a2-baeb-5adc870f6017)
+
+Para poder realizar conexiones seriales, se le agregó 
+
+La verificación de conexión de realiza más abajo
 ## Respuestas a las preguntas formuladas:
 
 ### ¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
@@ -160,7 +239,11 @@ Smartphone
 
 ![image](https://github.com/user-attachments/assets/7962e703-f049-45d1-ab12-04028ddf9a52)
 
+La razón por la que las PCs en diferentes VLANs pueden conectarse es gracias a la configuración del enrutamiento inter-VLAN en el router o en un switch de capa 3. Este tipo de enrutamiento permite que el tráfico de una VLAN se reenvíe a otra a través de subinterfaces en el router o directamente en un switch de capa 3, lo que rompe las barreras lógicas entre las VLANs y facilita la comunicación entre dispositivos que pertenecen a redes separadas. Además configuramos trunks en los switches permitiendo el paso de datos entre estos:
 
+![image](https://github.com/user-attachments/assets/5b0692ed-4f3f-4459-9e49-d5b082ca730a)
+
+Como podemos evidenciar, permite el paso de datos de cualquier VLAN
 
 ### Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
 
@@ -170,118 +253,12 @@ Smartphone
 
 
 
+
 ###  Evalúe y configure el protocolo de enrutamiento en las interfaces de red que se requieran. Anexe las evidencias de configuración.
-Evidencias de la configuración adjuntadas en los archivos .txt.
 
-
+Se envian archivos txt adjuntados1. 
 
 ## Resultados y analisis:
-### Configuración de los Switches
-
-1. **Asignación de VLANs a los puertos de acceso y trunks**:  
-   Para cada switch, se configuraron los puertos de acceso para asignarlos a una VLAN específica o configurarlos como trunks cuando conectaban a otros dispositivos.
-
-   - Configuración de un puerto en modo acceso:
-     ```bash
-     Switch#(config) interface [FastEthernet0/X]
-     Switch#(config-if) switchport access vlan [número de VLAN]
-     ```
-
-   - Configuración de un puerto en modo trunk:
-     ```bash
-     Switch#(config) interface [FastEthernet0/X]
-     Switch#(config-if) switchport mode trunk
-     Switch#(config-if) switchport trunk allowed vlan [lista de VLANs permitidas]
-     ```
-
-2. **Configuración del Protocolo Spanning Tree**:  
-   Se habilitó el **Rapid Spanning Tree Protocol (RSTP)** para la prevención de loops y optimización de la red.
-
-   ```bash
-   Switch#(config) spanning-tree mode rapid-pvst
-   ```
-3.**Asignación de direcciones IP a las interfaces VLAN:**
-   Se configuraron direcciones IP en las interfaces VLAN para permitir la administración remota y la intercomunicación entre VLANs a nivel de capa 3.
-   ```bash
-   Switch#(config) interface vlan [número de VLAN]
-   Switch#(config-if) ip address [dirección IP] [máscara de subred]
-   ```
-4.**Acceso remoto mediante Telnet:**
-   Se configuró el acceso remoto a los switches a través de Telnet, lo que permitió la administración remota de los dispositivos. Se asignaron 
-   contraseñas y se habilitó el protocolo de Telnet.
-   ```bash
-   Switch#(config) line vty 0 4
-   Switch#(config-line) password [contraseña]
-   Switch#(config-line) login
-   Switch#(config-line) transport input telnet
-   ```
-
-### Configuración General de los Routers
-
-1. **Asignación de direcciones IP a las interfaces**:  
-   Se asignaron direcciones IP a las interfaces físicas y subinterfaces de los routers, dependiendo de su función en la topología. Las subinterfaces se configuraron para el manejo de VLANs utilizando **encapsulación dot1Q**.
-
-   - **Configuración de una interfaz física**:
-     ```bash
-     Router#(config) interface [FastEthernet0/X]
-     Router#(config-if) ip address [dirección IP] [máscara de subred]
-     ```
-
-   - **Configuración de subinterfaces para VLANs**:
-     Las subinterfaces se configuraron utilizando **encapsulación dot1Q** para soportar múltiples VLANs en la misma interfaz física.
-
-     ```bash
-     Router#(config) interface [FastEthernet0/X.Y]
-     Router#(config-if) encapsulation dot1Q [número de VLAN]
-     Router#(config-if) ip address [dirección IP] [máscara de subred]
-     ```
-
-2. **Configuración de OSPF**:  
-   En los routers de la topología, con excepción del router **R_SOHO**, se implementó el protocolo de enrutamiento OSPF para manejar el enrutamiento dinámico. Se configuraron las áreas y las redes correspondientes.
-
-   ```bash
-   Router#(config) router ospf [ID de proceso]
-   Router#(config-router) network [red IP] [wildcard mask] area [número de área]
-
-### 3. Configuración de NAT en el Router R_SOHO
-
-En el router **R_SOHO**, se configuró **NAT** (Network Address Translation) para traducir las direcciones IP privadas a direcciones públicas, permitiendo que los dispositivos internos accedan a Internet.
-
-- **Asignación de NAT a las interfaces**:
-  - **Interfaz interna (LAN)**:
-    ```bash
-    Router#(config) interface [FastEthernet0/X]
-    Router#(config-if) ip nat inside
-    ```
-
-  - **Interfaz externa (WAN)**:
-    ```bash
-    Router#(config) interface [Serial0/X]
-    Router#(config-if) ip nat outside
-    ```
-
-- **Definición de una lista de acceso para NAT**:
-  Para definir qué direcciones IP internas serán traducidas:
-  ```bash
-  Router#(config) access-list [número de lista] permit [dirección IP interna] [wildcard mask]
-
-### 4. Configuración de las Interfaces WAN
-
-Las interfaces seriales se utilizaron para las conexiones WAN entre los routers. A continuación se muestra cómo se configuraron las direcciones IP y los parámetros de reloj en los enlaces seriales, dependiendo de la topología.
-
-- **Configuración de una interfaz serial**:
-  ```bash
-  Router#(config) interface Serial0/3/0
-  Router#(config-if) ip address [dirección IP] [máscara de subred]
-  ```
-
-5. **Acceso remoto mediante Telnet:**
-   Se habilitó el acceso remoto a los routers a través de Telnet, permitiendo la administración remota.
-   ```bash
-   Router#(config) line vty 0 4
-   Router#(config-line) password [contraseña]
-   Router#(config-line) login
-   ```
 
 ### documente todo el proceso de desarrollo del esquema de direccionamiento IPv4 propuesto por su equipo y diligencie las tablas de subneteo y direccionamiento de la red.
 
@@ -323,24 +300,17 @@ Otro problema que presentamos fue con el router SOHO relacionado con la comunica
 
 El último problema que enfrentamos fue con la VLAN 99, donde los dispositivos conectados al punto de acceso ligero (LAP) no lograban obtener una dirección IP automáticamente mediante DHCP. A pesar de que la configuración del servidor DHCP, los switches y demás componentes de red estaban correctos, el problema parecía estar relacionado específicamente con la configuración de la VLAN 99. No logramos identificar con precisión qué aspecto de la configuración causaba el fallo, lo que nos llevó a optar por asignar las direcciones IP de manera estática a los dispositivos inalámbricos. Este problema no pudo ser resuelto y, por tanto, la solución temporal fue establecer la configuración estática. 
 
-## Conclusiones y recomendaciones:
-
-En este laboratorio de redes SOHO se desarrollaron habilidades prácticas fundamentales para la planificación y configuración de una red empresarial, enfocándonos en la construcción física y lógica de una topología completa. Uno de los aspectos más destacados fue la implementación del cableado estructurado y la configuración de la topología desde el lado físico, lo cual permitió simular un entorno realista de instalación de red. Esta experiencia resultó invaluable para entender cómo el diseño físico y la conectividad entre dispositivos afectan directamente el rendimiento y la funcionalidad de la red.
-
-Durante la configuración de los servicios de red, nos enfrentamos a varios problemas que se convirtieron en oportunidades de aprendizaje. Uno de los principales desafíos fue la falta de comunicación entre las VLANs para la asignación de direcciones IP por parte del servidor DHCP, que se evidenció al no lograr que dispositivos de VLANs diferentes obtuvieran una dirección IP dinámica. Este reto nos permitió comprender mejor la importancia de contar con mecanismos como DHCP relay para la correcta comunicación entre segmentos de red.
-
-Otro problema relevante fue la falta de comunicación de los paquetes entre el router SOHO y los servidores, lo cual impidió la conectividad adecuada entre dispositivos y servidores. La causa principal parecía estar en la configuración de enrutamiento inter-VLAN, lo que subrayó la necesidad de revisar a fondo el proceso de configuración de subinterfaces y enrutamiento para garantizar la comunicación fluida en toda la red.
-
-Finalmente, enfrentamos un problema persistente con la VLAN 99, donde los dispositivos inalámbricos conectados al LAP no podían obtener direcciones IP de forma automática. A pesar de que todos los demás componentes, como el servidor DHCP y los switches, estaban bien configurados, el problema parecía originarse en la configuración de la VLAN, sin que lográramos identificar el fallo exacto. Esto nos llevó a optar por una configuración estática de IP como solución temporal, destacando la complejidad de administrar correctamente las VLANs y servicios de red en entornos inalámbricos.
-
-En conclusión, este laboratorio nos permitió experimentar los retos reales de la configuración y administración de redes SOHO, desde la planificación física del cableado hasta la configuración de servicios complejos. Los desafíos enfrentados fortalecieron nuestro entendimiento de la importancia de una configuración detallada y precisa, especialmente en el manejo de VLANs, enrutamiento, y servicios como DHCP y DNS. Estos conocimientos serán esenciales para implementar redes más robustas y eficientes en escenarios reales.
+## Conclusiones y recomendaciones
 
 ## Referencias
 
-* [1] J. Berenguer, “¿Cómo proteger los datos de las copias de seguridad? Guía para hacerlas correctamente,” RedesZone, https://www.redeszone.net/noticias/seguridad/guia-proteger-datos-copias-seguridad/ (accessed Sep. 29, 2024). 
-* [2] ManageEngine, “Configurar servidor DHCP | Configuración servidor DHCP en dispositivos Cisco - ManageEngine Network Configuration Manager,” Manageengine.com, 2024. https://www.manageengine.com/latam/network-configuration-manager/configurar-servidor-dhcp-dispositivos-cisco.html
-* [3] Altatec Seguridad. Como Configurar Servidor Web en Packet Tracer 2020. (5 de octubre de 2019). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=xkLK7MWUIgQ
-* [4] El profe García. Configuracion DHCP Con Packet Tracer. (28 de enero de 2013). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=l8FAx4T7AaA
-* [5] Network for you. DHCP DNS and Web Server Configuration in Cisco Packet Tracer | DHCP Server Configuration | DHCP Lab. (16 de abril de 2023). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=ZTNwwevT7S8
-* [6]Telecapp, “Protocolos de Enrutamiento RIP, OSPF, IS-IS, BGP, EIGRP - Telecapp,” telecapp.com. https://telecapp.com/protocolos-enrutamiento
-‌
+* J. F. Kurose y K. W. Ross. “Redes de computadores un enfoque descendente kurose, ross.” calameo.com. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://www.calameo.com/read/00080128935b20cf0317f
+* “Topologia estrella”. Clasificacion De Las Redes. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://clasificaciondelasredesblog.wordpress.com/2017/05/09/topologia-estrella/
+* “¿Qué es una red de área extendida (WAN)? - Explicación sobre las redes de área extendida - AWS”. Amazon Web Services, Inc. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://aws.amazon.com/es/what-is/wan/
+* E. Tetz, Cisco Networking All-in-One for Dummies. Wiley Sons, Inc., John, 2011.
+* Altatec Seguridad. Como Configurar Servidor Web en Packet Tracer 2020. (5 de octubre de 2019). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=xkLK7MWUIgQ
+* El profe García. Configuracion DHCP Con Packet Tracer. (28 de enero de 2013). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=l8FAx4T7AaA
+* Un poco de todo. Configuración de nube, 3 routers , servidores dhcp, dns y web en cisco packet tracer. (16 de junio de 2016). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=eewwKqL6sd0
+* Elim. Server, DSL Modem, Cloud Configuration on Cisco Packet Tracer Made Easy. (28 de julio de 2019). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=JumX9bXUXak
+* Network for you. DHCP DNS and Web Server Configuration in Cisco Packet Tracer | DHCP Server Configuration | DHCP Lab. (16 de abril de 2023). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=ZTNwwevT7S8
+* “Host name unresolved”. Home - Cisco Community. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://community.cisco.com/t5/server-networking/host-name-unresolved/td-p/3792433
