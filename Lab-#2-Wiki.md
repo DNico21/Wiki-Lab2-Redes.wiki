@@ -107,16 +107,25 @@ SW1:
 ![image](https://github.com/user-attachments/assets/9cce27db-2886-400a-995d-dacf29f623fd)
 
 
-
-
-
-
-
-
-
 ### Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
 
+Para revisat las Vlans, ingresamos al Switch y ponemos el comando show vlan brief
+
+SW2:
+![image](https://github.com/user-attachments/assets/a203a446-2b73-4e2a-b798-8b3bebce8384)
+
+SW3:
+![image](https://github.com/user-attachments/assets/da371ec0-a1ad-4d14-947a-efc1ad2e5028)
+
+SW1:
+![image](https://github.com/user-attachments/assets/c2c6ee73-920f-4920-a1b0-93e6a67971af)
+
+
+
 ### Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs y dispositivos móviles tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada
+
+
+
 
 ### Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
 
