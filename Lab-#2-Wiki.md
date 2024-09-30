@@ -154,6 +154,10 @@ En las siguiente tabla se resume la información de cada dispositivo:
 
 Uno de los problemas que encontramos durante el laboratorio fue la falta de comunicación entre las VLANs para la asignación de direcciones IP por parte del servidor DHCP. En particular, el servidor DHCP estaba ubicado en la VLAN 55 junto con las impresoras, y estas podían obtener direcciones IP de manera dinámica sin problemas. Sin embargo, al realizar pruebas desde otras VLANs, los dispositivos no podían recibir una dirección IP, ya que las solicitudes DHCP no alcanzaban al servidor. Esta situación evidenció un desafío significativo al intentar extender los servicios DHCP a toda la red con múltiples VLANs.
 
+Otro problema que presentamos fue con el router SOHO relacionado con la comunicación de paquetes entre los dispositivos y los servidores. A pesar de que los dispositivos estaban correctamente configurados en sus respectivas VLANs, los paquetes no se enviaban adecuadamente desde los dispositivos hacia los servidores ni viceversa. Este problema interrumpió la conectividad, impidiendo que los equipos accedieran a los servicios ofrecidos por los servidores, como WEB y DNS.
+
+El último problema que enfrentamos fue con la VLAN 99, donde los dispositivos conectados al punto de acceso ligero (LAP) no lograban obtener una dirección IP automáticamente mediante DHCP. A pesar de que la configuración del servidor DHCP, los switches y demás componentes de red estaban correctos, el problema parecía estar relacionado específicamente con la configuración de la VLAN 99. No logramos identificar con precisión qué aspecto de la configuración causaba el fallo, lo que nos llevó a optar por asignar las direcciones IP de manera estática a los dispositivos inalámbricos. Este problema no pudo ser resuelto y, por tanto, la solución temporal fue establecer la configuración estática. 
+
 ## Conclusiones y recomendaciones
 
 ## Referencias
