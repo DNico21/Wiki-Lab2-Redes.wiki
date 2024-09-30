@@ -45,7 +45,7 @@ La metodología seguida para el desarrollo del laboratorio de redes SOHO fue est
 
 ### ¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
 
- La mayoría de los dispositivos de usuario final (PCs, impresoras) deben obtener sus direcciones IP dinámicamente desde el Servidor DHCP. Esto es más fácil de gestionar, ya que no se requiere configurar manualmente cada dispositivo. Todos los dispositivos conectados a las VLAN 20, 40 y 55 deben obtener sus direcciones IP de manera dinámica mediante el servidor DHCP. Método: DHCP en el servidor (ya configurado en la VLAN 55).
+La mayoría de los dispositivos de usuario final (PCs, impresoras) deben obtener sus direcciones IP dinámicamente desde el Servidor DHCP. Esto es más fácil de gestionar, ya que no se requiere configurar manualmente cada dispositivo. Todos los dispositivos conectados a las VLAN 20, 40 y 55 deben obtener sus direcciones IP de manera dinámica mediante el servidor DHCP. Método: DHCP en el servidor (ya configurado en la VLAN 55).
 
 Algunos dispositivos críticos, como los routers, switches, el propio servidor DHCP y el gateway, necesitan tener una IP estática para asegurar la correcta configuración y gestión de la red.
 
@@ -103,16 +103,15 @@ SW1:
 
 
 
-
 ### Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
 
 
-### Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué
-comando TCP/IP debe utilizar? Capture la verificación realizada.
 
-###  Evalúe y configure el protocolo de enrutamiento en las interfaces de red que se requieran. Anexe la
-evidencias de configuración.
+### Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 
+
+
+###  Evalúe y configure el protocolo de enrutamiento en las interfaces de red que se requieran. Anexe las evidencias de configuración.
 
 
 
