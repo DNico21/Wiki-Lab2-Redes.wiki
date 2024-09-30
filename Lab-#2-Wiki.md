@@ -455,6 +455,16 @@ El último problema que enfrentamos fue con la VLAN 99, donde los dispositivos c
 
 ## Conclusiones y recomendaciones
 
+En este laboratorio de redes SOHO se desarrollaron habilidades prácticas fundamentales para la planificación y configuración de una red empresarial, enfocándonos en la construcción física y lógica de una topología completa. Uno de los aspectos más destacados fue la implementación del cableado estructurado y la configuración de la topología desde el lado físico, lo cual permitió simular un entorno realista de instalación de red. Esta experiencia resultó invaluable para entender cómo el diseño físico y la conectividad entre dispositivos afectan directamente el rendimiento y la funcionalidad de la red.
+
+Durante la configuración de los servicios de red, nos enfrentamos a varios problemas que se convirtieron en oportunidades de aprendizaje. Uno de los principales desafíos fue la falta de comunicación entre las VLANs para la asignación de direcciones IP por parte del servidor DHCP, que se evidenció al no lograr que dispositivos de VLANs diferentes obtuvieran una dirección IP dinámica. Este reto nos permitió comprender mejor la importancia de contar con mecanismos como DHCP relay para la correcta comunicación entre segmentos de red.
+
+Otro problema relevante fue la falta de comunicación de los paquetes entre el router SOHO y los servidores, lo cual impidió la conectividad adecuada entre dispositivos y servidores. La causa principal parecía estar en la configuración de enrutamiento inter-VLAN, lo que subrayó la necesidad de revisar a fondo el proceso de configuración de subinterfaces y enrutamiento para garantizar la comunicación fluida en toda la red.
+
+Finalmente, enfrentamos un problema persistente con la VLAN 99, donde los dispositivos inalámbricos conectados al LAP no podían obtener direcciones IP de forma automática. A pesar de que todos los demás componentes, como el servidor DHCP y los switches, estaban bien configurados, el problema parecía originarse en la configuración de la VLAN, sin que lográramos identificar el fallo exacto. Esto nos llevó a optar por una configuración estática de IP como solución temporal, destacando la complejidad de administrar correctamente las VLANs y servicios de red en entornos inalámbricos.
+
+En conclusión, este laboratorio nos permitió experimentar los retos reales de la configuración y administración de redes SOHO, desde la planificación física del cableado hasta la configuración de servicios complejos. Los desafíos enfrentados fortalecieron nuestro entendimiento de la importancia de una configuración detallada y precisa, especialmente en el manejo de VLANs, enrutamiento, y servicios como DHCP y DNS. Estos conocimientos serán esenciales para implementar redes más robustas y eficientes en escenarios reales.
+
 ## Referencias
 
 * J. F. Kurose y K. W. Ross. “Redes de computadores un enfoque descendente kurose, ross.” calameo.com. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://www.calameo.com/read/00080128935b20cf0317f
