@@ -118,6 +118,8 @@ evidencias de configuración.
 
 ## Resultados y analisis:
 
+### documente todo el proceso de desarrollo del esquema de direccionamiento IPv4 propuesto por su equipo y diligencie las tablas de subneteo y direccionamiento de la red.
+
 ### ¿Cuántas sub net necesito? EN este caso, fueron necesarias 4 sub redes en la red SOHO: 
      - Vlan 20 (Guest) : PC 1-3 , Smartphone (3 dispositivos)
      - Vlan 40 (Internal) : PC 2-4 , Tablet (3 dispositivos)
