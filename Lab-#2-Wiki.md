@@ -101,6 +101,65 @@ SW1:
 
 ### Verifique que haya conectividad entre las PCs y dispositivos móviles pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs y dispositivos móviles tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada
 
+PC 1
+
+![image](https://github.com/user-attachments/assets/ac1b747f-150d-49b7-9776-266dd6891456)
+
+![image](https://github.com/user-attachments/assets/eafd1724-f590-4925-aa71-2e471d9a34c0)
+
+![image](https://github.com/user-attachments/assets/5ae0978d-23cf-4e77-b7d1-7eefab948259)
+
+PC 2
+
+![image](https://github.com/user-attachments/assets/aaf3a59d-9e8b-433f-91b1-7272bcf5b855)
+
+![image](https://github.com/user-attachments/assets/63fe0cb6-7abb-4224-b35e-8c51dfc09d53)
+
+![image](https://github.com/user-attachments/assets/23a067ed-68ea-4d3e-a914-b89fd2ec3963)
+
+PC 3
+
+![image](https://github.com/user-attachments/assets/93268e4c-e4ab-4518-90df-2e9b15d777fd)
+
+![image](https://github.com/user-attachments/assets/b618a3b3-1461-4a9c-8b4c-330ea445a598)
+
+![image](https://github.com/user-attachments/assets/4594f430-1d4b-4d5f-a32c-64f18233bb7e)
+
+
+PC4
+
+![image](https://github.com/user-attachments/assets/2c2be587-fff1-4481-9c95-e3b200677334)
+
+
+![image](https://github.com/user-attachments/assets/4bbde8fa-cfbc-465b-90c5-6099e94a699c)
+
+
+![image](https://github.com/user-attachments/assets/e16f942e-ef7e-47a5-be92-3d2b71dab9d1)
+
+Tablet PC
+
+![image](https://github.com/user-attachments/assets/3e26e384-0eb6-4f1a-901d-4d65783c8ca6)
+
+![image](https://github.com/user-attachments/assets/190b5f8f-d5d9-4bd7-90f7-7f86306ca64c)
+
+![image](https://github.com/user-attachments/assets/8af2b701-fb86-4e2a-b8f3-19dadccfd952)
+
+Laptop 1
+
+![image](https://github.com/user-attachments/assets/c390851e-97e8-422a-9c13-304c85b0a82a)
+
+![image](https://github.com/user-attachments/assets/5bb7104a-39e1-4e18-acbc-25fd714725bc)
+
+![image](https://github.com/user-attachments/assets/e4110c7f-c65e-49ed-bfae-a1106f950a0b)
+
+Smartphone
+
+![image](https://github.com/user-attachments/assets/d2c4c97f-5973-4d41-9d0d-dc42801617b5)
+
+![image](https://github.com/user-attachments/assets/e5095cb2-e1c8-4009-8075-62c8b73da49f)
+
+![image](https://github.com/user-attachments/assets/7962e703-f049-45d1-ab12-04028ddf9a52)
+
 
 
 ### Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
