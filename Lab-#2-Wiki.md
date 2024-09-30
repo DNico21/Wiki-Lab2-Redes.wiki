@@ -117,7 +117,34 @@ Configuración DHCP:
 
 ![image](https://github.com/user-attachments/assets/11bea3b7-e6f3-44a2-baeb-5adc870f6017)
 
-Para poder realizar conexiones seriales, se le agregó 
+Para poder realizar conexiones seriales, se le agregó el modulo WIC-2T
+
+## Router SOHO
+
+En nuestro caso, usamos la IP pública 200.190.2.2 para la conexión con ISP_BOG
+
+![image](https://github.com/user-attachments/assets/0d3d7e60-7325-46c3-9ec2-67645d70b5a1)
+
+## Router ISP_BOG tendrá por un lado la IP publica del router SOHO y del siguiente router ISP_NET que tendrá configurado la IP del espacio de internet.
+
+![image](https://github.com/user-attachments/assets/4ac58d5a-c464-4dbd-a62f-61acb14fcafb)
+
+Como podemos evidenciar está la conexión con el Router SOHO
+
+![image](https://github.com/user-attachments/assets/fc6d93d9-7722-40e0-8726-afa0ab95e5f1)
+
+Y del siguiente Router ISP TX
+
+![image](https://github.com/user-attachments/assets/a2984d03-6bc1-4cfa-84f7-d9d38e4bf1b6)
+
+## Router ISP TX
+
+![image](https://github.com/user-attachments/assets/952c98c9-33e5-4085-8342-be7553f5bcaf)
+
+## R_Servers
+
+![image](https://github.com/user-attachments/assets/3e91f114-a04b-410c-81e3-2fff63e4c3d7)
+
 
 La verificación de conexión de realiza más abajo
 ## Respuestas a las preguntas formuladas:
