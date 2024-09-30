@@ -221,13 +221,10 @@ El último problema que enfrentamos fue con la VLAN 99, donde los dispositivos c
 
 ## Referencias
 
-* J. F. Kurose y K. W. Ross. “Redes de computadores un enfoque descendente kurose, ross.” calameo.com. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://www.calameo.com/read/00080128935b20cf0317f
-* “Topologia estrella”. Clasificacion De Las Redes. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://clasificaciondelasredesblog.wordpress.com/2017/05/09/topologia-estrella/
-* “¿Qué es una red de área extendida (WAN)? - Explicación sobre las redes de área extendida - AWS”. Amazon Web Services, Inc. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://aws.amazon.com/es/what-is/wan/
-* E. Tetz, Cisco Networking All-in-One for Dummies. Wiley Sons, Inc., John, 2011.
-* Altatec Seguridad. Como Configurar Servidor Web en Packet Tracer 2020. (5 de octubre de 2019). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=xkLK7MWUIgQ
-* El profe García. Configuracion DHCP Con Packet Tracer. (28 de enero de 2013). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=l8FAx4T7AaA
-* Un poco de todo. Configuración de nube, 3 routers , servidores dhcp, dns y web en cisco packet tracer. (16 de junio de 2016). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=eewwKqL6sd0
-* Elim. Server, DSL Modem, Cloud Configuration on Cisco Packet Tracer Made Easy. (28 de julio de 2019). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=JumX9bXUXak
-* Network for you. DHCP DNS and Web Server Configuration in Cisco Packet Tracer | DHCP Server Configuration | DHCP Lab. (16 de abril de 2023). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=ZTNwwevT7S8
-* “Host name unresolved”. Home - Cisco Community. Accedido el 19 de agosto de 2024. [En línea]. Disponible: https://community.cisco.com/t5/server-networking/host-name-unresolved/td-p/3792433
+* [1] J. Berenguer, “¿Cómo proteger los datos de las copias de seguridad? Guía para hacerlas correctamente,” RedesZone, https://www.redeszone.net/noticias/seguridad/guia-proteger-datos-copias-seguridad/ (accessed Sep. 29, 2024). 
+* [2] ManageEngine, “Configurar servidor DHCP | Configuración servidor DHCP en dispositivos Cisco - ManageEngine Network Configuration Manager,” Manageengine.com, 2024. https://www.manageengine.com/latam/network-configuration-manager/configurar-servidor-dhcp-dispositivos-cisco.html
+* [3] Altatec Seguridad. Como Configurar Servidor Web en Packet Tracer 2020. (5 de octubre de 2019). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=xkLK7MWUIgQ
+* [4] El profe García. Configuracion DHCP Con Packet Tracer. (28 de enero de 2013). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=l8FAx4T7AaA
+* [5] Network for you. DHCP DNS and Web Server Configuration in Cisco Packet Tracer | DHCP Server Configuration | DHCP Lab. (16 de abril de 2023). Accedido el 19 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=ZTNwwevT7S8
+* [6]Telecapp, “Protocolos de Enrutamiento RIP, OSPF, IS-IS, BGP, EIGRP - Telecapp,” telecapp.com. https://telecapp.com/protocolos-enrutamiento
+‌
