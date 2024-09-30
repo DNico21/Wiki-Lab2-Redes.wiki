@@ -142,11 +142,11 @@ En las siguiente tabla se resume la información de cada dispositivo:
 
 * **Servicios de Red:** Se configuraron los servidores DNS, DHCP y Web. El servidor DHCP fue configurado para asignar direcciones IP de manera dinámica a los dispositivos de la red, mientras que el servidor DNS gestionó la resolución de nombres de dominio. El servidor Web se utilizó para alojar una página personalizada a la que debían acceder todos los usuarios de la red.
 
-###  Presente el análisis y proceso de configuración de los servicios de red requeridos para el correcto funcionamiento de la red empresarial.
+###  Análisis y descripción del proceso de configuración de los servicios de red necesarios para el funcionamiento efectivo de la red empresarial.
 
 
 
-### Evalúe el flujo bidireccional de datos generado al acceder a la página alojada en el servidor Web por los nodos terminales (PCs y dispositivos móviles) de las diferentes VLANs que conforman la topología de la Figura 1, utilizando el servicio DNS. Como también, al verificar la conectividad de un PCs a otro y de un PC al Gateway. Justifique su análisis utilizando capturas con el simulador y los filtros de paquetes de Cisco Packet Tracer.
+### Flujo de datos al acceder a la página del servidor web desde los dispositivos en las diferentes VLANs utilizando DNS. También verifica la conectividad entre PCs y con el Gateway, justificando tu análisis con capturas del simulador y filtros de paquetes de Cisco Packet Tracer.
 
 
 
