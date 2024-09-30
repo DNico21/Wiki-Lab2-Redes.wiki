@@ -340,8 +340,9 @@ El comando TCP/IP es: telnet[dirreccion ip VLAN router/switch]
 Se envian archivos txt adjuntados1. 
 
 ## Resultados y analisis:
-### Configuración de los Switches
 
+###  Análisis y descripción del proceso de configuración de los servicios de red necesarios para el funcionamiento efectivo de la red empresarial:
+### Configuración de los Switches
 1. **Asignación de VLANs a los puertos de acceso y trunks**:  
    Para cada switch, se configuraron los puertos de acceso para asignarlos a una VLAN específica o configurarlos como trunks cuando conectaban a otros dispositivos.
 
@@ -382,7 +383,6 @@ Se envian archivos txt adjuntados1.
 
 ### Configuración General de los Routers
 
-###  Análisis y descripción del proceso de configuración de los servicios de red necesarios para el funcionamiento efectivo de la red empresarial.
 1. **Asignación de direcciones IP a las interfaces**:  
    Se asignaron direcciones IP a las interfaces físicas y subinterfaces de los routers, dependiendo de su función en la topología. Las subinterfaces se configuraron para el manejo de VLANs utilizando **encapsulación dot1Q**.
 
@@ -448,7 +448,8 @@ Las interfaces seriales se utilizaron para las conexiones WAN entre los routers.
    Router#(config-line) login
    ```
 
-### Flujo de datos al acceder a la página del servidor web desde los dispositivos en las diferentes VLANs utilizando DNS. También verifica la conectividad entre PCs y con el Gateway, justificando tu análisis con capturas del simulador y filtros de paquetes de Cisco Packet Tracer.
+### Flujo de datos al acceder a la página del servidor web desde los dispositivos en las diferentes VLANs utilizando DNS. También verifica la conectividad entre PCs y con el Gateway, justificando tu análisis con capturas del simulador y filtros de paquetes de Cisco Packet Tracer:
+
 **Conectividad entre nodos terminales y servidor WEB:**
 
 ![image](https://github.com/user-attachments/assets/f197a51f-e993-4f68-9061-fa5abcc647e5)
