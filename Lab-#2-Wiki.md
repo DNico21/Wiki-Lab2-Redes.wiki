@@ -246,7 +246,13 @@ La razón por la que las PCs en diferentes VLANs pueden conectarse es gracias a 
 Como podemos evidenciar, permite el paso de datos de cualquier VLAN
 
 ### Verifique que el protocolo STP esté configurado. ¿Qué comando CISCO debe utilizar? ¿Cuál Switch fue asignado como puente raíz? ¿Por qué? Capture la verificación realizada.
+Para verificar que el protocolo STP (Spanning Tree Protocol) esté configurado en un switch, se utiliza el siguiente comando en la línea de comandos del switch Cisco: show spanning-tree
+El Switch asignado como puente raíz es el switch 1. Porque este tiene menor dirreccion MAC y menor prioridad, esto lo podemos rectificar en las capturas donde se muestran los estadps "Root FWD" en el puerto Fa0/2 indican que este puerto está conectado al puente raíz.
 
+![image](https://github.com/user-attachments/assets/417d2278-b1c8-40ee-864b-e1c84ec64907)
+![image](https://github.com/user-attachments/assets/13cc7a23-82c1-4fcd-b5b5-0d4b395d6492)
+![image](https://github.com/user-attachments/assets/968eedf6-6db5-43e0-899f-c83dfca66590)
+![image](https://github.com/user-attachments/assets/c1d0ba3f-1e8e-4363-b359-b3a900489785)
 
 
 ### Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
