@@ -268,6 +268,123 @@ El comando TCP/IP es: telnet[dirreccion ip VLAN router/switch]
 Se envian archivos txt adjuntados1. 
 
 ## Resultados y analisis:
+### Configuración de los Switches
+
+1. **Asignación de VLANs a los puertos de acceso y trunks**:  
+   Para cada switch, se configuraron los puertos de acceso para asignarlos a una VLAN específica o configurarlos como trunks cuando conectaban a otros dispositivos.
+
+   - Configuración de un puerto en modo acceso:
+     ```bash
+     Switch#(config) interface [FastEthernet0/X]
+     Switch#(config-if) switchport access vlan [número de VLAN]
+     ```
+
+   - Configuración de un puerto en modo trunk:
+     ```bash
+     Switch#(config) interface [FastEthernet0/X]
+     Switch#(config-if) switchport mode trunk
+     Switch#(config-if) switchport trunk allowed vlan [lista de VLANs permitidas]
+     ```
+
+2. **Configuración del Protocolo Spanning Tree**:  
+   Se habilitó el **Rapid Spanning Tree Protocol (RSTP)** para la prevención de loops y optimización de la red.
+
+   ```bash
+   Switch#(config) spanning-tree mode rapid-pvst
+   ```
+3.**Asignación de direcciones IP a las interfaces VLAN:**
+   Se configuraron direcciones IP en las interfaces VLAN para permitir la administración remota y la intercomunicación entre VLANs a nivel de capa 3.
+   ```bash
+   Switch#(config) interface vlan [número de VLAN]
+   Switch#(config-if) ip address [dirección IP] [máscara de subred]
+   ```
+4.**Acceso remoto mediante Telnet:**
+   Se configuró el acceso remoto a los switches a través de Telnet, lo que permitió la administración remota de los dispositivos. Se asignaron 
+   contraseñas y se habilitó el protocolo de Telnet.
+   ```bash
+   Switch#(config) line vty 0 4
+   Switch#(config-line) password [contraseña]
+   Switch#(config-line) login
+   Switch#(config-line) transport input telnet
+   ```
+
+### Configuración General de los Routers
+
+1. **Asignación de direcciones IP a las interfaces**:  
+   Se asignaron direcciones IP a las interfaces físicas y subinterfaces de los routers, dependiendo de su función en la topología. Las subinterfaces se configuraron para el manejo de VLANs utilizando **encapsulación dot1Q**.
+
+   - **Configuración de una interfaz física**:
+     ```bash
+     Router#(config) interface [FastEthernet0/X]
+     Router#(config-if) ip address [dirección IP] [máscara de subred]
+     ```
+
+   - **Configuración de subinterfaces para VLANs**:
+     Las subinterfaces se configuraron utilizando **encapsulación dot1Q** para soportar múltiples VLANs en la misma interfaz física.
+
+     ```bash
+     Router#(config) interface [FastEthernet0/X.Y]
+     Router#(config-if) encapsulation dot1Q [número de VLAN]
+     Router#(config-if) ip address [dirección IP] [máscara de subred]
+     ```
+
+2. **Configuración de OSPF**:  
+   En los routers de la topología, con excepción del router **R_SOHO**, se implementó el protocolo de enrutamiento OSPF para manejar el enrutamiento dinámico. Se configuraron las áreas y las redes correspondientes.
+
+   ```bash
+   Router#(config) router ospf [ID de proceso]
+   Router#(config-router) network [red IP] [wildcard mask] area [número de área]
+
+### 3. Configuración de NAT en el Router R_SOHO
+
+En el router **R_SOHO**, se configuró **NAT** (Network Address Translation) para traducir las direcciones IP privadas a direcciones públicas, permitiendo que los dispositivos internos accedan a Internet.
+
+- **Asignación de NAT a las interfaces**:
+  - **Interfaz interna (LAN)**:
+    ```bash
+    Router#(config) interface [FastEthernet0/X]
+    Router#(config-if) ip nat inside
+    ```
+
+  - **Interfaz externa (WAN)**:
+    ```bash
+    Router#(config) interface [Serial0/X]
+    Router#(config-if) ip nat outside
+    ```
+
+- **Definición de una lista de acceso para NAT**:
+  Para definir qué direcciones IP internas serán traducidas:
+  ```bash
+  Router#(config) access-list [número de lista] permit [dirección IP interna] [wildcard mask]
+
+### 4. Configuración de las Interfaces WAN
+
+Las interfaces seriales se utilizaron para las conexiones WAN entre los routers. A continuación se muestra cómo se configuraron las direcciones IP y los parámetros de reloj en los enlaces seriales, dependiendo de la topología.
+
+- **Configuración de una interfaz serial**:
+  ```bash
+  Router#(config) interface Serial0/3/0
+  Router#(config-if) ip address [dirección IP] [máscara de subred]
+  ```
+
+5. **Acceso remoto mediante Telnet:**
+   Se habilitó el acceso remoto a los routers a través de Telnet, permitiendo la administración remota.
+   ```bash
+   Router#(config) line vty 0 4
+   Router#(config-line) password [contraseña]
+   Router#(config-line) login
+   ```
+**Conectividad entre nodos terminales y servidor WEB:**
+
+![image](https://github.com/user-attachments/assets/f197a51f-e993-4f68-9061-fa5abcc647e5)
+![image](https://github.com/user-attachments/assets/4aa6e715-98e0-448e-ae4b-b132fd20d1ec)
+![image](https://github.com/user-attachments/assets/d2815ffb-7e71-4c91-b5cf-e9892c8572f5)
+![image](https://github.com/user-attachments/assets/221ab308-c54f-4d9e-9d1f-084695a287a2)
+
+**Conectividad entre PCs:**
+
+![image](https://github.com/user-attachments/assets/6de9cde6-d75c-4411-ab5a-81eb9b426cd2)
+
 
 ### documente todo el proceso de desarrollo del esquema de direccionamiento IPv4 propuesto por su equipo y diligencie las tablas de subneteo y direccionamiento de la red.
 
