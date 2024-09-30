@@ -145,8 +145,45 @@ Y del siguiente Router ISP TX
 
 ![image](https://github.com/user-attachments/assets/3e91f114-a04b-410c-81e3-2fff63e4c3d7)
 
+## Configuración DNS SERVER
+
+![image](https://github.com/user-attachments/assets/fc923c51-e0cc-4ee4-ac9a-bff8f409bd81)
+
+## Configuración Web_Server
+
+### Este server tiene la dirección IP
+
+![image](https://github.com/user-attachments/assets/3d9be3e5-1d02-4a30-b30d-1cfd777327f6)
+
+En este caso, desabilitamos HTTPS para la configuración en el puerto 80 como era solicitado en la topología
+
+![image](https://github.com/user-attachments/assets/80b13b0e-7f1e-4487-a4a3-5351f99965ef)
+
+
+###DNS server:
+
+Le asignamos la Address 161.130.4.130 y el nombre sdd (Samuel - David - Deivid)
+
+![image](https://github.com/user-attachments/assets/5606c9b4-0c32-46e2-9d28-1811cc97e0f5)
+
+Y la IP
+
+![image](https://github.com/user-attachments/assets/5475e711-6428-4f9e-9428-2c006225470e)
+
+
+## Verificación Página web:
+
+### Desde una PC:
+
+![Imagen de WhatsApp 2024-09-29 a las 22 54 10_82eeba96](https://github.com/user-attachments/assets/57cb682d-b9d4-4fad-8cce-47a74ac268af)
+
+### Desde la laptop (wireless)
+
+![Imagen de WhatsApp 2024-09-29 a las 22 54 17_f9bbaa80](https://github.com/user-attachments/assets/35634b8b-1fa1-41fd-b9ac-3d2bf0064380)
+
 
 La verificación de conexión de realiza más abajo
+
 ## Respuestas a las preguntas formuladas:
 
 ### ¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
@@ -166,14 +203,22 @@ Objetivo: Usar un pool de direcciones públicas que se asignan dinámicamente cu
 
 Para esta pregunta, usamos el comando ipconfig /all ya usado previamente
 
-Tablet:
+### Tablet:
+
 ![image](https://github.com/user-attachments/assets/929efcc3-7c9c-4121-8a34-3fd8abb939c4)
-Laptop:
+
+### Laptop:
+
 ![image](https://github.com/user-attachments/assets/0c6518ba-d807-4035-8943-72813860b6d3)
-Smartphone:
+
+### Smartphone:
+
 ![image](https://github.com/user-attachments/assets/dcb53824-710e-42f2-9c2b-b453af1790f9)
-Printer 3
+
+### Printer 3
+
 ![image](https://github.com/user-attachments/assets/9b51d88c-e065-4d57-8916-ed8f79c941a0)
+
 PC 1
 ![image](https://github.com/user-attachments/assets/0d26b62c-d48d-477e-ad5c-d44838417760)
 PC 2
