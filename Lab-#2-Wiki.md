@@ -256,8 +256,11 @@ El Switch asignado como puente raíz es el switch 1. Porque este tiene menor dir
 
 
 ### Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R_SOHO. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+El comando TCP/IP es: telnet[dirreccion ip VLAN router/switch]
 
-
+![image](https://github.com/user-attachments/assets/82a37388-f1f7-4b7b-816d-89bab724a654)
+![image](https://github.com/user-attachments/assets/7ccb8fa8-5b09-4ce3-bb0d-3a2b4972030d)
+![image](https://github.com/user-attachments/assets/a7c667a4-bcc7-49b1-8e65-49286c44a46f)
 
 
 ###  Evalúe y configure el protocolo de enrutamiento en las interfaces de red que se requieran. Anexe las evidencias de configuración.
